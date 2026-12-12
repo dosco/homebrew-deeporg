@@ -5,13 +5,13 @@
 class Graphjin < Formula
   desc "One AI agent for your whole organization (old name of deeporg)"
   homepage "https://deeporg.io"
-  version "3.28.46"
+  version "3.28.47"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/dosco/deeporg/releases/download/v3.28.46/deeporg_3.28.46_darwin_amd64.tar.gz"
-      sha256 "2a4d96b9a276a2d5cc0180e7870eb7b898ecd02d555960fefd2114445b372c1a"
+      url "https://github.com/dosco/deeporg/releases/download/v3.28.47/deeporg_3.28.47_darwin_amd64.tar.gz"
+      sha256 "5a5506597f4f8b5e064fe91de330a752b71a83914dc64a9dc7eff6b2743561fa"
 
       define_method(:install) do
         bin.install "deeporg"
@@ -19,8 +19,8 @@ class Graphjin < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/dosco/deeporg/releases/download/v3.28.46/deeporg_3.28.46_darwin_arm64.tar.gz"
-      sha256 "85b409ec862ff7df929ca8cd57ff5bff04af30e5964e8e9cca9ac4d782827eb9"
+      url "https://github.com/dosco/deeporg/releases/download/v3.28.47/deeporg_3.28.47_darwin_arm64.tar.gz"
+      sha256 "5ae65893453386b6bb4c3fe3e171ce9e6829a91d24e4f2284a8259d2dbda4901"
 
       define_method(:install) do
         bin.install "deeporg"
@@ -31,16 +31,16 @@ class Graphjin < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dosco/deeporg/releases/download/v3.28.46/deeporg_3.28.46_linux_amd64.tar.gz"
-      sha256 "074e234b8d1c226728f581f4b1442d0c5d965667035df4f09f233563d2fad89d"
+      url "https://github.com/dosco/deeporg/releases/download/v3.28.47/deeporg_3.28.47_linux_amd64.tar.gz"
+      sha256 "4e5f5f0c76310570af1949526dbeb37897191d34219fe2df20499baaca3c5aca"
       define_method(:install) do
         bin.install "deeporg"
         bin.install_symlink bin/"deeporg" => "graphjin"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/dosco/deeporg/releases/download/v3.28.46/deeporg_3.28.46_linux_arm64.tar.gz"
-      sha256 "aace59450159974adb41958fa5b1874c81255d112b202924a416b78ad74c319d"
+      url "https://github.com/dosco/deeporg/releases/download/v3.28.47/deeporg_3.28.47_linux_arm64.tar.gz"
+      sha256 "d17a9398c88ceee399fc3294993f5f15f6beda0b097e81bf265aaf79baa2de20"
       define_method(:install) do
         bin.install "deeporg"
         bin.install_symlink bin/"deeporg" => "graphjin"
